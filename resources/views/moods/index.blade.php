@@ -20,7 +20,7 @@
             main>:last-child { margin-bottom: 0!important; }
         }
         ::-webkit-scrollbar { display: none; }
-    </style>
+    </style >
 
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <script id="tailwind-config">
